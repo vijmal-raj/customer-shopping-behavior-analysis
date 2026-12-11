@@ -136,7 +136,7 @@ customer-shopping-behavior-analysis/
 
 ## 👩‍💻 Author
 
-**Suryaa Shre T**
+**Vimal Raj**
 
 Aspiring Data Analyst | Python | SQL | Power BI
 
